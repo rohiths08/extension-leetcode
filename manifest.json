@@ -11,7 +11,7 @@
   "content_scripts": [
     {
       "matches": [
-        "https://leetcode.com/problemset/*"
+        "https://leetcode.com/problems/*"
       ],
       "js": [
         "content.js"
@@ -21,10 +21,16 @@
   "background": {
     "service_worker": "background.js"
   },
-  "web_accessible_resources" : [
+  "web_accessible_resources": [
     {
-      "resources": ["assets/bookmarks.png","assets/delete.png","assests/play.png"],
-      "matches" : ["<all_urls>"]
+      "resources": [
+        "assets/bookmark.png",
+        "assets/delete.png",
+        "assets/play.png"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
     }
   ],
   "action": {
